@@ -1,0 +1,20 @@
+﻿
+  GET|HEAD        / ..... login ÔÇ║ AuthController@login
+  GET|HEAD        category category.index ÔÇ║ CategoryCÔÇª
+  POST            category category.store ÔÇ║ CategoryCÔÇª
+  GET|HEAD        category/create category.create ÔÇ║ CÔÇª
+  GET|HEAD        category/{category} category.show  ÔÇª
+  PUT|PATCH       category/{category} category.updateÔÇª
+  DELETE          category/{category} category.destroÔÇª
+  GET|HEAD        category/{category}/edit category.eÔÇª
+  GET|HEAD        dashboard dashboard ÔÇ║ routes/web.phÔÇª
+  POST            login postLogin ÔÇ║ AuthController@poÔÇª
+  POST            logout logout ÔÇ║ AuthController@logoÔÇª
+  POST            postRegister postRegister ÔÇ║ AuthConÔÇª
+  GET|HEAD        register register ÔÇ║ AuthController@ÔÇª
+  GET|HEAD        storage/{path} storage.local ÔÇ║ vendÔÇª
+  PUT             storage/{path} storage.local.uploadÔÇª
+  GET|HEAD        up vendor/laravel/framework/src/IllÔÇª
+
+                                   Showing [16] routes
+
